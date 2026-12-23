@@ -30,4 +30,4 @@ def hello():
 
 ## Моя презентация
 
-[Открыть презентацию](https://drive.google.com/file/d/1m5_-iaE1hI2HuRrCpak_RLQ6kCAwU6Oo/view?usp=drivesdk)
+[Открыть презентацию]https://docs.google.com/presentation/d/1GDdJ9S1lvoyr2btulEuFHjudIi6rgNEx/edit?usp=drivesdk&ouid=103711850352970271830&rtpof=true&sd=true
